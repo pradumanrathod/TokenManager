@@ -1,0 +1,17 @@
+2026-06-07 10:00:00 INFO [server] Starting PulseLog processing engine...
+2026-06-07 10:00:01 INFO [server] Initializing database connect pool
+2026-06-07 10:00:02 WARNING [db] Connection attempt 1 failed, retrying...
+2026-06-07 10:00:03 ERROR [db] Database timeout on connection query
+2026-06-07 10:00:04 ERROR [db] Database timeout on connection query
+2026-06-07 10:00:06 INFO [db] Connection successfully established on attempt 2
+2026-06-07 10:00:10 INFO [auth] Session manager started
+2026-06-07 10:01:00 ERROR [api] API timeout while contacting authentication provider
+2026-06-07 10:01:05 WARNING [api] Retrying authentication handshake
+2026-06-07 10:01:10 INFO [api] Authentication handshake complete
+2026-06-08 10:02:15 ERROR [cache] Redis disconnected from redis-master.service
+2026-06-08 10:02:16 ERROR [cache] Redis disconnected from redis-master.service
+2026-06-08 10:02:20 INFO [cache] Redis connection re-established
+2026-06-08 10:05:00 INFO [server] Health check OK - all services reporting online
+2026-06-08 10:05:30 ERROR [db] Database timeout on connection query
+2026-06-08 10:06:00 INFO [server] Received SIGTERM signal, shutting down server...
+2026-06-08 10:06:05 INFO [server] Graceful recovery complete. Shutdown successful.

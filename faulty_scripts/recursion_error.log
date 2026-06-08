@@ -1,0 +1,44 @@
+﻿Starting infinite recursion test...
+Current call stack depth: 500
+Current call stack depth: 1000
+Current call stack depth: 1500
+Current call stack depth: 2000
+Current call stack depth: 2500
+Current call stack depth: 3000
+Current call stack depth: 3500
+Current call stack depth: 4000
+Current call stack depth: 4500
+Current call stack depth: 5000
+Current call stack depth: 5500
+Current call stack depth: 6000
+Current call stack depth: 6500
+Current call stack depth: 7000
+Current call stack depth: 7500
+Current call stack depth: 8000
+Current call stack depth: 8500
+Current call stack depth: 9000
+Current call stack depth: 9500
+Current call stack depth: 10000
+node : C:\Users\praduman\Desktop\WEBDEV\contextmanager\faulty_scripts\recursion_error.js:4
+At line:1 char:95
++ ... me_error.log 2>&1; node recursion_error.js > recursion_error.log 2>&1
++                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\pradum...sion_error.js:4:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  depth++;
+  ^
+
+RangeError: Maximum call stack size exceeded
+    at infiniteRecursion (C:\Users\praduman\Desktop\WEBDEV\contextmanager\faulty_scripts\recursion_error.js:4:3)
+    at infiniteRecursion (C:\Users\praduman\Desktop\WEBDEV\contextmanager\faulty_scripts\recursion_error.js:8:10)
+    at infiniteRecursion (C:\Users\praduman\Desktop\WEBDEV\contextmanager\faulty_scripts\recursion_error.js:8:10)
+    at infiniteRecursion (C:\Users\praduman\Desktop\WEBDEV\contextmanager\faulty_scripts\recursion_error.js:8:10)
+    at infiniteRecursion (C:\Users\praduman\Desktop\WEBDEV\contextmanager\faulty_scripts\recursion_error.js:8:10)
+    at infiniteRecursion (C:\Users\praduman\Desktop\WEBDEV\contextmanager\faulty_scripts\recursion_error.js:8:10)
+    at infiniteRecursion (C:\Users\praduman\Desktop\WEBDEV\contextmanager\faulty_scripts\recursion_error.js:8:10)
+    at infiniteRecursion (C:\Users\praduman\Desktop\WEBDEV\contextmanager\faulty_scripts\recursion_error.js:8:10)
+    at infiniteRecursion (C:\Users\praduman\Desktop\WEBDEV\contextmanager\faulty_scripts\recursion_error.js:8:10)
+    at infiniteRecursion (C:\Users\praduman\Desktop\WEBDEV\contextmanager\faulty_scripts\recursion_error.js:8:10)
+
+Node.js v22.11.0

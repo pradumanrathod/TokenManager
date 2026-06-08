@@ -1,0 +1,22 @@
+﻿node : C:\Users\praduman\Desktop\WEBDEV\contextmanager\faulty_scripts\syntax_error.js:6
+At line:1 char:1
++ node syntax_error.js > syntax_error.log 2>&1; node runtime_error.js > ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\pradum...ntax_error.js:6:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+function startServer() {
+^^^^^^^^
+
+SyntaxError: Unexpected token 'function'
+    at wrapSafe (node:internal/modules/cjs/loader:1469:18)
+    at Module._compile (node:internal/modules/cjs/loader:1491:20)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+
+Node.js v22.11.0
