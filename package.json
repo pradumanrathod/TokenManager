@@ -1,0 +1,10 @@
+{
+  "name": "token-manager-monorepo",
+  "version": "1.0.0",
+  "description": "Full-stack log analysis and token optimization application",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}

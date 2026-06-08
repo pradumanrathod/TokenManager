@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Local build output
+dist/
+build/
+
+# Temporary logs
+*.log
+backend/uploads/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
