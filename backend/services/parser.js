@@ -26,14 +26,14 @@ function parseLogs(content) {
     }
 
     // 2. Extract Log Level
-    const levelRegex = /\b(DEBUG|INFO|WARN|WARNING|ERROR|FATAL|CRITICAL|SUCCESS)\b/i;
+    const levelRegex = /\b(DEBUG|INFO|WARN|WARNING|ERROR|FATAL|CRITICAL|SUCCESS|ERR)\b/i;
     const levelMatch = line.match(levelRegex);
     let level = "INFO";
     if (levelMatch) {
       const rawLevel = levelMatch[1].toUpperCase();
       if (rawLevel === "WARNING") {
         level = "WARN";
-      } else if (rawLevel === "CRITICAL" || rawLevel === "FATAL") {
+      } else if (rawLevel === "CRITICAL" || rawLevel === "FATAL" || rawLevel === "ERR") {
         level = "ERROR";
       } else {
         level = rawLevel;
